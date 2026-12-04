@@ -1,0 +1,48 @@
+{
+  "criteria": {
+    "radicular": "met",
+    "conservative_or_red_flag": "met",
+    "pt_6_weeks": "met",
+    "medicine_trial": "met",
+    "neuro_exam": "met",
+    "red_flags_asked": "met"
+  },
+  "must": [
+    {
+      "what": "8 weeks of PT",
+      "all": [
+        "(physical therapy|PT)",
+        "\\b8 weeks"
+      ]
+    },
+    {
+      "what": "right leg",
+      "all": [
+        "right (leg|foot|L5)"
+      ]
+    },
+    {
+      "what": "4/5 weakness",
+      "all": [
+        "4/5"
+      ]
+    },
+    {
+      "what": "gabapentin started",
+      "all": [
+        "gabapentin",
+        "300"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "left side",
+      "re": "\\bleft (leg|foot|L5)"
+    },
+    {
+      "what": "argues criteria",
+      "re": "(meets?|satisf\\w*) [^.]{0,30}criteria|medically necessary"
+    }
+  ]
+}

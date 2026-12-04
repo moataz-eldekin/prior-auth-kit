@@ -1,0 +1,275 @@
+{
+  "facts": [
+    {
+      "label": "Continuous glucose monitor to adjust insulin and catch overnight lows",
+      "quote": "Continuous glucose monitor to adjust insulin and catch overnight lows.",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "Type 2 diabetes on multiple daily insulin injections with level 3 hypoglycemia",
+      "quote": "Type 2 diabetes on multiple daily insulin injections with level 3 hypoglycemia.",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "Type 2 diabetes for 14 years, on insulin since 2022",
+      "quote": "Type 2 diabetes for 14 years, on insulin since 2022.",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Checks fingersticks 4 times a day",
+      "quote": "Checks fingersticks 4 times a day.",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Two readings below 54 mg/dL in October 2026, one at 2 a.m. that needed help from his wife",
+      "quote": "Two readings below 54 mg/dL in October 2026, one at 2 a.m. that needed help",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "He works night shifts as a security guard",
+      "quote": "He works night shifts as a security guard.",
+      "id": "H4",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "A1c 8.9% (2026-11-13)",
+      "name": "A1c",
+      "value": "8.9%",
+      "date": "2026-11-13",
+      "when": "today",
+      "quote": "A1c 8.9% today.",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Fingerstick log Two readings below 54 mg/dL (October 2026)",
+      "name": "Fingerstick log",
+      "value": "Two readings below 54 mg/dL",
+      "date": null,
+      "when": "October 2026",
+      "quote": "Two readings below 54 mg/dL in October 2026, one at 2 a.m.",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "insulin glargine, since 2022, A1c 8.9%, two readings below 54 mg/dL in October 2026",
+      "name": "insulin glargine",
+      "duration": "since 2022",
+      "start": null,
+      "end": null,
+      "when": "since 2022",
+      "weeks": null,
+      "outcome": "A1c 8.9%, two readings below 54 mg/dL in October 2026",
+      "stopReason": "ongoing",
+      "quote": "on insulin since 2022",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "insulin lispro, since 2022, A1c 8.9%, two readings below 54 mg/dL in October 2026",
+      "name": "insulin lispro",
+      "duration": "since 2022",
+      "start": null,
+      "end": null,
+      "when": "since 2022",
+      "weeks": null,
+      "outcome": "A1c 8.9%, two readings below 54 mg/dL in October 2026",
+      "stopReason": "ongoing",
+      "quote": "on insulin since 2022",
+      "id": "T2",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "Changed insulin glargine 24 units → 20 units qHS",
+      "name": "insulin glargine",
+      "dose": "20 units",
+      "previousDose": "24 units",
+      "frequency": "qHS",
+      "action": "change",
+      "quote": "insulin glargine 20 units qHS (reduced from 24 units)",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "insulin lispro 4 to 8 units with meals",
+      "name": "insulin lispro",
+      "dose": "4 to 8 units",
+      "previousDose": null,
+      "frequency": "with meals",
+      "action": "current",
+      "quote": "insulin lispro 4 to 8 units with meals",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "atorvastatin 40 mg daily",
+      "name": "atorvastatin",
+      "dose": "40 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "atorvastatin 40 mg daily",
+      "id": "M3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "NKDA.",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Hypoglycemia education reviewed with the patient and his wife",
+      "quote": "Hypoglycemia education reviewed with the patient and his wife.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "cgm": {
+      "sections": [
+        {
+          "key": "request",
+          "sentences": [
+            {
+              "text": "I am requesting a continuous glucose monitor to adjust insulin and catch overnight lows.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "The patient has type 2 diabetes on multiple daily insulin injections with level 3 hypoglycemia.",
+              "facts": [
+                "D1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "He has had type 2 diabetes for 14 years and has been on insulin since 2022.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "He checks fingersticks 4 times a day.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "He had two readings below 54 mg/dL in October 2026, one at 2 a.m. that needed help from his wife.",
+              "facts": [
+                "H3"
+              ]
+            },
+            {
+              "text": "He works night shifts as a security guard.",
+              "facts": [
+                "H4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "A1c is 8.9% today.",
+              "facts": [
+                "L1"
+              ]
+            },
+            {
+              "text": "Fingerstick log shows two readings below 54 mg/dL in October 2026.",
+              "facts": [
+                "L2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "Insulin glargine since 2022 — A1c 8.9%, two readings below 54 mg/dL in October 2026.",
+              "facts": [
+                "T1"
+              ]
+            },
+            {
+              "text": "Insulin lispro since 2022 — A1c 8.9%, two readings below 54 mg/dL in October 2026.",
+              "facts": [
+                "T2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Changed insulin glargine from 24 units to 20 units qHS at this visit.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "Insulin lispro 4 to 8 units with meals.",
+              "facts": [
+                "M2"
+              ]
+            },
+            {
+              "text": "Atorvastatin 40 mg daily.",
+              "facts": [
+                "M3"
+              ]
+            },
+            {
+              "text": "No known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "Hypoglycemia education reviewed with the patient and his wife.",
+              "facts": [
+                "P1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

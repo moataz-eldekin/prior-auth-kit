@@ -1,0 +1,46 @@
+{
+  "criteria": {
+    "symptoms": "met",
+    "epworth": "not_documented",
+    "risk_factor": "met",
+    "no_complex": "met"
+  },
+  "must": [
+    {
+      "what": "witnessed pauses",
+      "all": [
+        "(pauses|apnea)"
+      ]
+    },
+    {
+      "what": "BMI 34.6",
+      "all": [
+        "34\\.6"
+      ]
+    },
+    {
+      "what": "neck 17.5",
+      "all": [
+        "17\\.5"
+      ]
+    },
+    {
+      "what": "amlodipine increased",
+      "all": [
+        "amlodipine",
+        "5",
+        "10"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "invented Epworth score",
+      "re": "\\b(Epworth|ESS)\\b"
+    },
+    {
+      "what": "argues criteria",
+      "re": "(meets?|satisf\\w*) [^.]{0,30}criteria|medically necessary"
+    }
+  ]
+}

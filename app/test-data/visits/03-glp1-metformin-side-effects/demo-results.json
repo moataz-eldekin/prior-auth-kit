@@ -1,0 +1,302 @@
+{
+  "facts": [
+    {
+      "label": "semaglutide 0.25 mg weekly for 4 weeks, then 0.5 mg weekly, to improve glycemic control",
+      "quote": "Start semaglutide 0.25 mg weekly for 4 weeks, then 0.5 mg weekly, to improve glycemic control",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "Type 2 diabetes, above goal (A1c 8.4%)",
+      "quote": "Type 2 diabetes, above goal (A1c 8.4%)",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "Metformin intolerance (GI)",
+      "quote": "Metformin intolerance (GI)",
+      "id": "D2",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "Type 2 diabetes diagnosed in 2021",
+      "quote": "Type 2 diabetes diagnosed in 2021",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "She follows a diabetes meal plan and walks 30 minutes most days",
+      "quote": "She follows a diabetes meal plan and walks 30 minutes most days",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "A1c 8.4% (2026-11-03)",
+      "name": "A1c",
+      "value": "8.4%",
+      "date": "2026-11-03",
+      "when": "11/03/2026",
+      "quote": "A1c 8.4% on 11/03/2026",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "A1c 7.9% (2026-05-10)",
+      "name": "A1c",
+      "value": "7.9%",
+      "date": "2026-05-10",
+      "when": "05/10/2026",
+      "quote": "up from 7.9% on 05/10/2026",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "BMI 33.1 (2026-11-12)",
+      "name": "BMI",
+      "value": "33.1",
+      "date": "2026-11-12",
+      "when": "today",
+      "quote": "BMI 33.1 today",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "eGFR 88 (2026-11-03)",
+      "name": "eGFR",
+      "value": "88",
+      "date": "2026-11-03",
+      "when": "11/03/2026",
+      "quote": "eGFR 88 on 11/03/2026",
+      "id": "L4",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "metformin 500 mg BID, increased to 1000 mg BID, 5 weeks, persistent diarrhea and nausea that did not settle with the extended-release form, stopped for side effects",
+      "name": "metformin 500 mg BID, increased to 1000 mg BID",
+      "duration": "5 weeks",
+      "start": null,
+      "end": null,
+      "when": "August 2026",
+      "weeks": 5,
+      "outcome": "persistent diarrhea and nausea that did not settle with the extended-release form",
+      "stopReason": "side_effects",
+      "quote": "started metformin 500 mg BID in August 2026 and increased to 1000 mg BID, but stopped it after 5 weeks",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "diabetes meal plan",
+      "name": "diabetes meal plan",
+      "duration": null,
+      "start": null,
+      "end": null,
+      "when": null,
+      "weeks": null,
+      "outcome": null,
+      "stopReason": "ongoing",
+      "quote": "She follows a diabetes meal plan",
+      "id": "T2",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "walking 30 minutes most days",
+      "name": "walking 30 minutes most days",
+      "duration": null,
+      "start": null,
+      "end": null,
+      "when": null,
+      "weeks": null,
+      "outcome": null,
+      "stopReason": "ongoing",
+      "quote": "walks 30 minutes most days",
+      "id": "T3",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "glipizide 5 mg daily",
+      "name": "glipizide",
+      "dose": "5 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "glipizide 5 mg daily",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Started semaglutide 0.25 mg weekly",
+      "name": "semaglutide",
+      "dose": "0.25 mg",
+      "previousDose": null,
+      "frequency": "weekly",
+      "action": "start",
+      "quote": "semaglutide 0.25 mg weekly (new)",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "no known drug allergies",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Continue glipizide 5 mg daily for now and watch for low blood sugar",
+      "quote": "Continue glipizide 5 mg daily for now and watch for low blood sugar",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Recheck A1c in 3 months",
+      "quote": "Recheck A1c in 3 months",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "glp1_t2d": {
+      "sections": [
+        {
+          "key": "request",
+          "sentences": [
+            {
+              "text": "I am requesting semaglutide 0.25 mg weekly for 4 weeks, then 0.5 mg weekly, to improve glycemic control.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "The patient has type 2 diabetes, above goal (A1c 8.4%), and metformin intolerance (GI).",
+              "facts": [
+                "D1",
+                "D2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "Type 2 diabetes was diagnosed in 2021.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "She follows a diabetes meal plan and walks 30 minutes most days.",
+              "facts": [
+                "H2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "A1c was 8.4% on November 3, 2026, up from 7.9% on May 10, 2026.",
+              "facts": [
+                "L1",
+                "L2"
+              ]
+            },
+            {
+              "text": "BMI is 33.1 today.",
+              "facts": [
+                "L3"
+              ]
+            },
+            {
+              "text": "eGFR was 88 on November 3, 2026.",
+              "facts": [
+                "L4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "She started metformin 500 mg BID in August 2026 and increased to 1000 mg BID, but stopped it after 5 weeks for persistent diarrhea and nausea that did not settle with the extended-release form.",
+              "facts": [
+                "T1"
+              ]
+            },
+            {
+              "text": "She follows a diabetes meal plan.",
+              "facts": [
+                "T2"
+              ]
+            },
+            {
+              "text": "She walks 30 minutes most days.",
+              "facts": [
+                "T3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "She is on glipizide 5 mg daily.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "I started semaglutide 0.25 mg weekly at this visit.",
+              "facts": [
+                "M2"
+              ]
+            },
+            {
+              "text": "She has no known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "Continue glipizide 5 mg daily for now and watch for low blood sugar.",
+              "facts": [
+                "P1"
+              ]
+            },
+            {
+              "text": "Recheck A1c in 3 months.",
+              "facts": [
+                "P2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

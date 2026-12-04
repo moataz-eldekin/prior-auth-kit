@@ -1,0 +1,349 @@
+{
+  "facts": [
+    {
+      "label": "Right total knee arthroplasty",
+      "quote": "Right total knee arthroplasty.",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "Pre-operative medical clearance",
+      "quote": "Pre-operative medical clearance.",
+      "id": "R2",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "End-stage primary osteoarthritis of the right knee, failed conservative treatment",
+      "quote": "End-stage primary osteoarthritis of the right knee, failed conservative treatment.",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "72-year-old woman with right knee pain for 4 years, worse over the past year",
+      "quote": "right knee pain for 4 years, worse over the past year.",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "She can walk only one block, uses a cane, and needs the rail for stairs",
+      "quote": "She can walk only one block, uses a cane, and needs the rail for stairs.",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Night pain 3 to 4 times a week",
+      "quote": "Night pain 3 to 4 times a week.",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "The left knee had one cortisone injection in 2024 and is not a problem now",
+      "quote": "The left knee had one cortisone injection in 2024 and is not a problem now.",
+      "id": "H4",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Right knee varus deformity",
+      "quote": "Right knee varus deformity,",
+      "id": "E1",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Right knee effusion",
+      "quote": "effusion,",
+      "id": "E2",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Right knee range of motion 5 to 95 degrees",
+      "quote": "range of motion 5 to 95 degrees,",
+      "id": "E3",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Right knee crepitus",
+      "quote": "crepitus.",
+      "id": "E4",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Left knee range of motion 0 to 120 degrees",
+      "quote": "Left knee range of motion 0 to 120 degrees.",
+      "id": "E5",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "X-ray right knee severe medial joint space narrowing, bone-on-bone contact, osteophytes, Kellgren-Lawrence grade 4 (2026-06-02)",
+      "name": "X-ray right knee",
+      "value": "severe medial joint space narrowing, bone-on-bone contact, osteophytes, Kellgren-Lawrence grade 4",
+      "date": "2026-06-02",
+      "when": "06/02/2026",
+      "quote": "X-ray right knee 06/02/2026: severe medial joint space narrowing, bone-on-bone contact, osteophytes, Kellgren-Lawrence grade 4.",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "X-ray left knee mild medial narrowing, grade 2 (2026-06-02)",
+      "name": "X-ray left knee",
+      "value": "mild medial narrowing, grade 2",
+      "date": "2026-06-02",
+      "when": "06/02/2026",
+      "quote": "X-ray left knee 06/02/2026: mild medial narrowing, grade 2.",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "BMI 36.2 (2026-11-16)",
+      "name": "BMI",
+      "value": "36.2",
+      "date": "2026-11-16",
+      "when": "today",
+      "quote": "BMI 36.2 today.",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "physical therapy for the right knee, 12 weeks, no lasting benefit",
+      "name": "physical therapy for the right knee",
+      "duration": "12 weeks",
+      "start": "2026-01-01",
+      "end": "2026-03-31",
+      "when": "January to March 2026",
+      "weeks": 12,
+      "outcome": "no lasting benefit",
+      "stopReason": "ineffective",
+      "quote": "physical therapy for the right knee from January to March 2026, 12 weeks, with no lasting benefit.",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "cortisone injection to the right knee, 3 weeks of benefit, helped for 3 weeks",
+      "name": "cortisone injection to the right knee",
+      "duration": "3 weeks of benefit",
+      "start": null,
+      "end": null,
+      "when": "July 2026",
+      "weeks": 3,
+      "outcome": "helped for 3 weeks",
+      "stopReason": "ineffective",
+      "quote": "Cortisone injection to the right knee in July 2026 helped for 3 weeks.",
+      "id": "T2",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "naproxen 500 mg BID, 6 months, stomach upset, stopped for side effects",
+      "name": "naproxen 500 mg BID",
+      "duration": "6 months",
+      "start": null,
+      "end": "2026-09-30",
+      "when": "stopped in September 2026",
+      "weeks": 26,
+      "outcome": "stomach upset",
+      "stopReason": "side_effects",
+      "quote": "naproxen 500 mg BID for 6 months and stopped in September 2026 because of stomach upset.",
+      "id": "T3",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "acetaminophen 1000 mg TID",
+      "name": "acetaminophen",
+      "dose": "1000 mg",
+      "previousDose": null,
+      "frequency": "TID",
+      "action": "current",
+      "quote": "acetaminophen 1000 mg TID",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "levothyroxine 75 mcg daily",
+      "name": "levothyroxine",
+      "dose": "75 mcg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "levothyroxine 75 mcg daily.",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "codeine (nausea)",
+      "name": "codeine",
+      "reaction": "nausea",
+      "quote": "codeine (nausea).",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Continue acetaminophen 1000 mg TID",
+      "quote": "Continue acetaminophen 1000 mg TID.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "knee_arthroplasty": {
+      "sections": [
+        {
+          "key": "request",
+          "sentences": [
+            {
+              "text": "I am requesting right total knee arthroplasty and pre-operative medical clearance.",
+              "facts": [
+                "R1",
+                "R2"
+              ]
+            },
+            {
+              "text": "The diagnosis is end-stage primary osteoarthritis of the right knee, failed conservative treatment.",
+              "facts": [
+                "D1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "She is a 72-year-old woman with right knee pain for 4 years, worse over the past year.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "She can walk only one block, uses a cane, and needs the rail for stairs.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "She has night pain 3 to 4 times a week.",
+              "facts": [
+                "H3"
+              ]
+            },
+            {
+              "text": "The left knee had one cortisone injection in 2024 and is not a problem now.",
+              "facts": [
+                "H4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "On exam, the right knee has varus deformity, effusion, range of motion 5 to 95 degrees, and crepitus.",
+              "facts": [
+                "E1",
+                "E2",
+                "E3",
+                "E4"
+              ]
+            },
+            {
+              "text": "Left knee range of motion is 0 to 120 degrees.",
+              "facts": [
+                "E5"
+              ]
+            },
+            {
+              "text": "X-ray of the right knee on June 2, 2026 shows severe medial joint space narrowing, bone-on-bone contact, osteophytes, Kellgren-Lawrence grade 4.",
+              "facts": [
+                "L1"
+              ]
+            },
+            {
+              "text": "X-ray of the left knee on June 2, 2026 shows mild medial narrowing, grade 2.",
+              "facts": [
+                "L2"
+              ]
+            },
+            {
+              "text": "BMI is 36.2 today.",
+              "facts": [
+                "L3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "She had physical therapy for the right knee from January to March 2026, 12 weeks, with no lasting benefit.",
+              "facts": [
+                "T1"
+              ]
+            },
+            {
+              "text": "Cortisone injection to the right knee in July 2026 helped for 3 weeks.",
+              "facts": [
+                "T2"
+              ]
+            },
+            {
+              "text": "Naproxen 500 mg BID for 6 months was stopped in September 2026 because of stomach upset.",
+              "facts": [
+                "T3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Current medications are acetaminophen 1000 mg TID and levothyroxine 75 mcg daily.",
+              "facts": [
+                "M1",
+                "M2"
+              ]
+            },
+            {
+              "text": "She has an allergy to codeine (nausea).",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "Continue acetaminophen 1000 mg TID.",
+              "facts": [
+                "P1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

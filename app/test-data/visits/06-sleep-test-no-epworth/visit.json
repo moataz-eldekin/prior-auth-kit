@@ -1,0 +1,44 @@
+{
+  "title": "Home sleep test with no Epworth score",
+  "blurb": "Loud snoring and witnessed pauses in breathing, but the note never records an Epworth score. The criteria table prints it as Not documented, never a number.",
+  "patient": {
+    "name": "Anthony Russo",
+    "dob": "1981-12-05",
+    "sex": "male"
+  },
+  "visitDate": "2026-11-10",
+  "setting": "Clinic visit",
+  "service": "home_sleep_test",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4401",
+    "memberId": "EHP-118265940"
+  },
+  "request": {
+    "services": [
+      {
+        "system": "CPT",
+        "code": "95806",
+        "display": "Sleep study, unattended, heart rate, oxygen saturation, airflow and effort"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "R06.83",
+        "display": "Snoring"
+      },
+      {
+        "system": "ICD-10-CM",
+        "code": "R40.0",
+        "display": "Somnolence"
+      }
+    ],
+    "quantity": "1 study",
+    "start": "2026-11-17",
+    "end": "2027-02-14",
+    "priority": "standard"
+  },
+  "order": 6
+}

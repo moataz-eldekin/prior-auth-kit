@@ -1,0 +1,40 @@
+{
+  "title": "Lumbar MRI after 8 weeks of therapy",
+  "blurb": "The same request done right: 8 weeks of physical therapy with dates, a full neuro exam and red flags asked about. Every criterion is met.",
+  "patient": {
+    "name": "Dana Whitfield",
+    "dob": "1968-03-02",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-19",
+  "setting": "Clinic visit",
+  "service": "lumbar_mri",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4401",
+    "memberId": "EHP-503377129"
+  },
+  "request": {
+    "services": [
+      {
+        "system": "CPT",
+        "code": "72148",
+        "display": "MRI lumbar spine without contrast"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "M54.17",
+        "display": "Radiculopathy, lumbosacral region"
+      }
+    ],
+    "quantity": "1 study",
+    "start": "2026-11-24",
+    "end": "2027-01-23",
+    "siteOfService": "Outpatient imaging center",
+    "priority": "standard"
+  },
+  "order": 2
+}

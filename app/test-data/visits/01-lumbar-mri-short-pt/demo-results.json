@@ -1,0 +1,322 @@
+{
+  "facts": [
+    {
+      "label": "MRI lumbar spine without contrast to look for a disc herniation",
+      "quote": "MRI lumbar spine without contrast to look for a disc herniation",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "Lumbar radiculopathy, left, likely L5-S1 disc herniation",
+      "quote": "Lumbar radiculopathy, left, likely L5-S1 disc herniation",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "low back pain for 5 weeks that started after lifting boxes at work, radiates down the back of the left leg to the ankle with tingling in the left foot, pain 7/10, worse with sitting, wakes him at night",
+      "quote": "low back pain for 5 weeks that started after lifting boxes at work",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "pain radiates down the back of the left leg to the ankle, with tingling in the left foot",
+      "quote": "pain radiates down the back of the left leg to the ankle",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Pain 7/10, worse with sitting, wakes him at night",
+      "quote": "Pain 7/10, worse with sitting, wakes him at night",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Lumbar paraspinal tenderness",
+      "quote": "Lumbar paraspinal tenderness",
+      "id": "E1",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Positive straight leg raise on the left at 45 degrees",
+      "quote": "Positive straight leg raise on the left at 45 degrees",
+      "id": "E2",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Strength 5/5 in both legs",
+      "quote": "Strength 5/5 in both legs",
+      "id": "E3",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Left ankle reflex decreased",
+      "quote": "Left ankle reflex decreased",
+      "id": "E4",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Decreased sensation over the lateral left foot",
+      "quote": "Decreased sensation over the lateral left foot",
+      "id": "E5",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "No red flags",
+      "quote": "No red flags",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "Denies saddle numbness and bowel or bladder changes",
+      "quote": "Denies saddle numbness and bowel or bladder changes",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "physical therapy, 3 weeks (6 sessions), little improvement",
+      "name": "physical therapy",
+      "duration": "3 weeks (6 sessions)",
+      "start": "2026-10-27",
+      "end": null,
+      "when": "10/27/2026",
+      "weeks": 3,
+      "outcome": "little improvement",
+      "stopReason": "ongoing",
+      "quote": "started physical therapy on 10/27/2026 and has done 3 weeks",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "naproxen 500 mg BID, 4 weeks, partial relief",
+      "name": "naproxen 500 mg BID",
+      "duration": "4 weeks",
+      "start": null,
+      "end": null,
+      "when": null,
+      "weeks": 4,
+      "outcome": "partial relief",
+      "stopReason": "ongoing",
+      "quote": "taken naproxen 500 mg BID for 4 weeks with partial relief",
+      "id": "T2",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "naproxen 500 mg BID",
+      "name": "naproxen",
+      "dose": "500 mg",
+      "previousDose": null,
+      "frequency": "BID",
+      "action": "current",
+      "quote": "naproxen 500 mg BID",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "lisinopril 10 mg daily",
+      "name": "lisinopril",
+      "dose": "10 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "lisinopril 10 mg daily",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "Allergies: NKDA",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Referral for an epidural steroid injection",
+      "quote": "before referral for an epidural steroid injection",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Continue physical therapy and home exercises",
+      "quote": "Continue physical therapy and home exercises",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Follow up after the MRI",
+      "quote": "Follow up after the MRI",
+      "id": "P3",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "lumbar_mri": {
+      "sections": [
+        {
+          "key": "request",
+          "sentences": [
+            {
+              "text": "I am requesting MRI lumbar spine without contrast to look for a disc herniation.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "Diagnosis: lumbar radiculopathy, left, likely L5-S1 disc herniation.",
+              "facts": [
+                "D1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "The patient has had low back pain for 5 weeks that started after lifting boxes at work.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "The pain radiates down the back of the left leg to the ankle with tingling in the left foot.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "Pain is 7/10, worse with sitting, and wakes him at night.",
+              "facts": [
+                "H3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "On exam there is lumbar paraspinal tenderness.",
+              "facts": [
+                "E1"
+              ]
+            },
+            {
+              "text": "Straight leg raise is positive on the left at 45 degrees.",
+              "facts": [
+                "E2"
+              ]
+            },
+            {
+              "text": "Strength is 5/5 in both legs.",
+              "facts": [
+                "E3"
+              ]
+            },
+            {
+              "text": "Left ankle reflex is decreased.",
+              "facts": [
+                "E4"
+              ]
+            },
+            {
+              "text": "There is decreased sensation over the lateral left foot.",
+              "facts": [
+                "E5"
+              ]
+            },
+            {
+              "text": "No red flags.",
+              "facts": [
+                "N1"
+              ]
+            },
+            {
+              "text": "He denies saddle numbness and bowel or bladder changes.",
+              "facts": [
+                "N2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "He started physical therapy on October 27, 2026 and has done 3 weeks (6 sessions) with little improvement.",
+              "facts": [
+                "T1"
+              ]
+            },
+            {
+              "text": "He has taken naproxen 500 mg BID for 4 weeks with partial relief.",
+              "facts": [
+                "T2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Current medications: naproxen 500 mg BID and lisinopril 10 mg daily.",
+              "facts": [
+                "M1",
+                "M2"
+              ]
+            },
+            {
+              "text": "No known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "Referral for an epidural steroid injection.",
+              "facts": [
+                "P1"
+              ]
+            },
+            {
+              "text": "Continue physical therapy and home exercises.",
+              "facts": [
+                "P2"
+              ]
+            },
+            {
+              "text": "Follow up after the MRI.",
+              "facts": [
+                "P3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

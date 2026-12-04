@@ -1,0 +1,239 @@
+{
+  "facts": [
+    {
+      "label": "Home sleep apnea test",
+      "quote": "Home sleep apnea test.",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "Suspected obstructive sleep apnea",
+      "quote": "Suspected obstructive sleep apnea.",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "Hypertension, not at goal",
+      "quote": "Hypertension, not at goal.",
+      "id": "D2",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "Wife reports loud snoring every night and pauses in his breathing during sleep for the past 2 years",
+      "quote": "wife reports loud snoring every night and pauses in his breathing during sleep for the past 2 years",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "He wakes up gasping a few times a week and feels unrefreshed",
+      "quote": "He wakes up gasping a few times a week and feels unrefreshed.",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "He dozes off watching TV in the evening and once in a meeting",
+      "quote": "He dozes off watching TV in the evening and once in a meeting.",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Hypertension for 3 years",
+      "quote": "Hypertension for 3 years.",
+      "id": "H4",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "BMI 34.6",
+      "quote": "BMI 34.6.",
+      "id": "E1",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Neck circumference 17.5 inches",
+      "quote": "Neck circumference 17.5 inches.",
+      "id": "E2",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Blood pressure 142/90",
+      "quote": "Blood pressure 142/90.",
+      "id": "E3",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Crowded oropharynx, Mallampati 4",
+      "quote": "Crowded oropharynx, Mallampati 4.",
+      "id": "E4",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "no heart failure",
+      "quote": "no heart failure",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no COPD or home oxygen",
+      "quote": "no COPD or home oxygen",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no stroke",
+      "quote": "no stroke",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no neuromuscular disease",
+      "quote": "no neuromuscular disease",
+      "id": "N4",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "Changed amlodipine 5 mg → 10 mg daily",
+      "name": "amlodipine",
+      "dose": "10 mg",
+      "previousDose": "5 mg",
+      "frequency": "daily",
+      "action": "change",
+      "quote": "amlodipine 10 mg daily (increased from 5 mg)",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "Allergies: NKDA.",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Discussed not driving when drowsy",
+      "quote": "Discussed not driving when drowsy.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "home_sleep_test": {
+      "sections": [
+        {
+          "key": "request",
+          "sentences": [
+            {
+              "text": "I am requesting a home sleep apnea test for suspected obstructive sleep apnea and hypertension, not at goal.",
+              "facts": [
+                "R1",
+                "D1",
+                "D2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "His wife reports loud snoring every night and pauses in his breathing during sleep for the past 2 years.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "He wakes up gasping a few times a week and feels unrefreshed.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "He dozes off watching TV in the evening and once in a meeting.",
+              "facts": [
+                "H3"
+              ]
+            },
+            {
+              "text": "He has had hypertension for 3 years.",
+              "facts": [
+                "H4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "BMI 34.6, neck circumference 17.5 inches, blood pressure 142/90, and crowded oropharynx with Mallampati 4.",
+              "facts": [
+                "E1",
+                "E2",
+                "E3",
+                "E4"
+              ]
+            },
+            {
+              "text": "He has no heart failure, no COPD or home oxygen, no stroke, and no neuromuscular disease.",
+              "facts": [
+                "N1",
+                "N2",
+                "N3",
+                "N4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": []
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "At this visit, amlodipine was increased from 5 mg to 10 mg daily.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "No known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "Discussed not driving when drowsy.",
+              "facts": [
+                "P1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "_about": "Sample payer criteria written for this kit. They are modeled on the shape of common commercial and Medicare policies, but they are NOT any real plan's policy. Replace them with the policy of the plan you submit to, and have a clinician review every rule. Patterns are case-insensitive regular expressions matched against each fact's label and quote.",
+  "services": {
+    "lumbar_mri": {
+      "label": "MRI lumbar spine",
+      "category": "imaging",
+      "policy": "Sample policy: advanced imaging of the lumbar spine for low back pain",
+      "criteria": [
+        {
+          "id": "radicular",
+          "text": "Low back pain with radicular symptoms (pain, numbness or weakness down the leg)",
+          "type": "documented",
+          "kinds": ["history", "exam", "diagnosis"],
+          "patterns": ["radiat", "sciatica", "radicul", "down the (left |right |l |r )?leg", "numb", "tingl", "paresthes"]
+        },
+        {
+          "id": "conservative_or_red_flag",
+          "text": "At least 6 weeks of conservative care, or a red flag",
+          "anyOf": [
+            {
+              "id": "pt_6_weeks",
+              "text": "At least 6 weeks of physical therapy or a supervised exercise program",
+              "short": "Physical therapy",
+              "type": "tried",
+              "patterns": ["physical therapy", "\\bPT\\b", "physiotherapy", "exercise program", "chiropract"],
+              "minWeeks": 6
+            },
+            {
+              "id": "red_flag",
+              "text": "A red flag: cauda equina signs, progressive weakness, cancer history, fever or major trauma",
+              "short": "Red flag",
+              "type": "documented",
+              "kinds": ["history", "exam", "diagnosis"],
+              "patterns": ["cauda equina", "saddle (an|numb)", "(bowel|bladder) (incontinence|retention|dysfunction)", "progressive (weakness|deficit|neurolog)", "foot drop", "history of (cancer|malignan)", "metasta", "\\bfever", "major trauma"]
+            }
+          ]
+        },
+        {
+          "id": "medicine_trial",
+          "text": "A trial of an anti-inflammatory or other pain medicine",
+          "type": "tried",
+          "patterns": ["naproxen", "ibuprofen", "nsaid", "meloxicam", "diclofenac", "celecoxib", "cyclobenzaprine", "gabapentin", "acetaminophen"],
+          "minWeeks": 0
+        },
+        {
+          "id": "neuro_exam",
+          "text": "A neurologic exam of the legs (strength, reflexes, sensation or straight leg raise)",
+          "type": "documented",
+          "kinds": ["exam"],
+          "patterns": ["strength", "reflex", "straight leg", "\\bSLR\\b", "sensation", "neuro", "5/5", "4/5"]
+        },
+        {
+          "id": "red_flags_asked",
+          "text": "Red flags asked about, with the answer recorded",
+          "type": "documented",
+          "kinds": ["negative", "history"],
+          "patterns": ["red flag", "saddle", "bowel", "bladder", "fever", "weight loss", "cancer", "cauda"]
+        }
+      ]
+    },
+    "glp1_t2d": {
+      "label": "Semaglutide (Ozempic) for type 2 diabetes",
+      "category": "drug",
+      "policy": "Sample policy: GLP-1 receptor agonists for type 2 diabetes",
+      "criteria": [
+        {
+          "id": "t2d",
+          "text": "Diagnosis of type 2 diabetes",
+          "type": "documented",
+          "kinds": ["diagnosis", "history"],
+          "patterns": ["type 2 diabetes", "type ii diabetes", "\\bT2DM\\b", "\\bDM2\\b", "\\bDM II\\b", "\\bT2D\\b"]
+        },
+        {
+          "id": "a1c",
+          "text": "A1c of 7.0% or higher within the last 90 days",
+          "type": "result",
+          "patterns": ["a1c", "hba1c", "hemoglobin a1c", "glycated"],
+          "maxDays": 90,
+          "min": 7.0
+        },
+        {
+          "id": "metformin",
+          "text": "Metformin for at least 12 weeks, or stopped for side effects or a contraindication",
+          "type": "tried",
+          "patterns": ["metformin", "glucophage"],
+          "minWeeks": 12,
+          "acceptStop": ["side_effects", "contraindicated"]
+        },
+        {
+          "id": "not_weight_only",
+          "text": "Prescribed to lower blood sugar, not for weight loss alone",
+          "type": "documented",
+          "kinds": ["request", "plan"],
+          "patterns": ["glyc", "glucose", "a1c", "blood sugar", "diabetes", "\\bDM\\b"]
+        }
+      ]
+    },
+    "adalimumab_ra": {
+      "label": "Adalimumab for rheumatoid arthritis",
+      "category": "drug",
+      "policy": "Sample policy: TNF inhibitors for rheumatoid arthritis",
+      "criteria": [
+        {
+          "id": "ra",
+          "text": "Diagnosis of moderate to severe rheumatoid arthritis",
+          "type": "documented",
+          "kinds": ["diagnosis"],
+          "patterns": ["rheumatoid arthritis", "\\bRA\\b"]
+        },
+        {
+          "id": "csdmard",
+          "text": "Methotrexate or another conventional DMARD for at least 12 weeks, or stopped for side effects",
+          "type": "tried",
+          "patterns": ["methotrexate", "\\bMTX\\b", "leflunomide", "sulfasalazine", "hydroxychloroquine", "plaquenil"],
+          "minWeeks": 12,
+          "acceptStop": ["side_effects", "contraindicated"]
+        },
+        {
+          "id": "tb",
+          "text": "Negative tuberculosis test within the last 12 months",
+          "type": "result",
+          "patterns": ["\\bTB\\b", "tubercul", "quantiferon", "\\bIGRA\\b", "\\bPPD\\b", "t-spot"],
+          "maxDays": 365,
+          "metValue": "negative|non-?reactive|\\bneg\\b|0 ?mm",
+          "notMetValue": "^(?!.*\\b(non|not)\\b).*\\b(positive|reactive|pos)\\b"
+        },
+        {
+          "id": "hep_b",
+          "text": "Hepatitis B screening result on file",
+          "type": "result",
+          "patterns": ["hepatitis b", "hep b", "\\bHBsAg\\b", "\\bHBV\\b"]
+        }
+      ]
+    },
+    "cgm": {
+      "label": "Continuous glucose monitor",
+      "category": "equipment",
+      "policy": "Sample policy: continuous glucose monitors (modeled on the shape of Medicare's CGM coverage rules)",
+      "criteria": [
+        {
+          "id": "diabetes",
+          "text": "Diagnosis of diabetes",
+          "type": "documented",
+          "kinds": ["diagnosis", "history"],
+          "patterns": ["diabetes", "\\bT[12]DM\\b", "\\bDM\\b"]
+        },
+        {
+          "id": "insulin_or_hypo",
+          "text": "Uses insulin, or has a history of problem low blood sugar",
+          "anyOf": [
+            {
+              "id": "insulin",
+              "text": "Uses insulin",
+              "short": "Insulin",
+              "type": "documented",
+              "kinds": ["medicine", "history", "tried"],
+              "patterns": ["insulin", "glargine", "lispro", "aspart", "degludec", "detemir", "lantus", "humalog", "novolog"]
+            },
+            {
+              "id": "hypoglycemia",
+              "text": "History of problem low blood sugar (level 2 or 3 hypoglycemia)",
+              "short": "Low blood sugar",
+              "type": "documented",
+              "kinds": ["history", "diagnosis"],
+              "patterns": ["hypoglyc", "low blood sugar", "glucose (under|below|<) ?(54|70)"]
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "text": "Seen in person or by telehealth about diabetes within the last 6 months",
+          "type": "documented",
+          "kinds": ["request", "diagnosis", "history", "plan"],
+          "patterns": ["diabet", "glucose", "insulin", "a1c"]
+        }
+      ]
+    },
+    "home_sleep_test": {
+      "label": "Home sleep apnea test",
+      "category": "test",
+      "policy": "Sample policy: sleep testing for suspected obstructive sleep apnea",
+      "criteria": [
+        {
+          "id": "symptoms",
+          "text": "Symptoms of sleep apnea: loud snoring, witnessed pauses in breathing, or daytime sleepiness",
+          "type": "documented",
+          "kinds": ["history", "diagnosis"],
+          "patterns": ["snor", "apnea", "pauses in breathing", "stops breathing", "gasp", "chok", "sleepiness", "somnolence", "falls asleep"]
+        },
+        {
+          "id": "epworth",
+          "text": "Epworth Sleepiness Scale score of 10 or higher",
+          "type": "result",
+          "patterns": ["epworth", "\\bESS\\b"],
+          "min": 10
+        },
+        {
+          "id": "risk_factor",
+          "text": "A risk factor: BMI of 30 or higher, neck over 17 inches, or high blood pressure",
+          "anyOf": [
+            {
+              "id": "bmi",
+              "text": "BMI of 30 or higher",
+              "short": "BMI",
+              "type": "result",
+              "patterns": ["\\bBMI\\b", "body mass"],
+              "min": 30
+            },
+            {
+              "id": "neck",
+              "text": "Neck over 17 inches",
+              "short": "Neck size",
+              "type": "result",
+              "patterns": ["neck"],
+              "min": 17.1
+            },
+            {
+              "id": "htn",
+              "text": "High blood pressure",
+              "short": "High blood pressure",
+              "type": "documented",
+              "kinds": ["diagnosis", "history"],
+              "patterns": ["hypertension", "\\bHTN\\b", "high blood pressure"]
+            }
+          ]
+        },
+        {
+          "id": "no_complex",
+          "text": "No condition that needs an in-lab study instead (heart failure, COPD needing oxygen, neuromuscular disease)",
+          "type": "documented",
+          "kinds": ["negative"],
+          "patterns": ["heart failure", "\\bCHF\\b", "copd", "oxygen", "neuromuscular", "\\bALS\\b", "stroke"]
+        }
+      ]
+    },
+    "knee_arthroplasty": {
+      "label": "Total knee replacement",
+      "category": "procedure",
+      "policy": "Sample policy: total knee arthroplasty for osteoarthritis",
+      "criteria": [
+        {
+          "id": "xray",
+          "text": "X-ray of the knee showing severe osteoarthritis, within the last 12 months",
+          "type": "result",
+          "patterns": ["x-?ray", "radiograph", "\\bXR\\b"],
+          "maxDays": 365,
+          "metValue": "severe|bone[- ]on[- ]bone|grade (3|4|iii|iv)|kellgren.{0,20}(3|4)|KL ?(3|4)"
+        },
+        {
+          "id": "function",
+          "text": "Pain that limits daily activities",
+          "type": "documented",
+          "kinds": ["history"],
+          "patterns": ["walk", "stairs", "daily (activit|living)", "\\bADL", "limit", "unable", "difficulty", "night pain", "cane"]
+        },
+        {
+          "id": "conservative_12",
+          "text": "At least 12 weeks of conservative care (physical therapy, anti-inflammatories, injections or bracing)",
+          "type": "tried",
+          "patterns": ["physical therapy", "\\bPT\\b", "naproxen", "ibuprofen", "meloxicam", "nsaid", "diclofenac", "injection", "brace", "exercise program"],
+          "minWeeks": 12
+        },
+        {
+          "id": "bmi",
+          "text": "BMI under 40",
+          "type": "result",
+          "patterns": ["\\bBMI\\b", "body mass"],
+          "max": 39.9
+        }
+      ]
+    },
+    "pet_ct_nodule": {
+      "label": "PET-CT for a lung nodule",
+      "category": "imaging",
+      "policy": "Sample policy: PET-CT for solitary pulmonary nodules",
+      "criteria": [
+        {
+          "id": "ct",
+          "text": "CT chest within the last 90 days showing the nodule",
+          "type": "result",
+          "patterns": ["\\bCT\\b", "\\bLDCT\\b", "low[- ]dose CT", "computed tomography", "CT chest", "CT of the chest"],
+          "maxDays": 90,
+          "metValue": "nodule|nod\\b|mass|lesion"
+        },
+        {
+          "id": "size",
+          "text": "A solid nodule of 8 mm or larger",
+          "type": "documented",
+          "kinds": ["result", "diagnosis", "history"],
+          "patterns": ["\\b([89]|[1-2]\\d)(\\.\\d)? ?mm\\b", "\\b([1-2](\\.\\d)?|0\\.[89]) ?cm\\b"]
+        },
+        {
+          "id": "risk",
+          "text": "Smoking history or other cancer risk recorded",
+          "type": "documented",
+          "kinds": ["history"],
+          "patterns": ["smok", "pack[- ]?y", "\\bppd\\b", "tobacco", "asbestos", "family history of lung"]
+        }
+      ]
+    }
+  }
+}

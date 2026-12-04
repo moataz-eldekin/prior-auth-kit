@@ -1,0 +1,46 @@
+{
+  "criteria": {
+    "radicular": "met",
+    "conservative_or_red_flag": "not_met",
+    "pt_6_weeks": "not_met",
+    "red_flag": "not_documented",
+    "medicine_trial": "met",
+    "neuro_exam": "met",
+    "red_flags_asked": "met"
+  },
+  "must": [
+    {
+      "what": "3 weeks of physical therapy",
+      "all": [
+        "(physical therapy|PT)",
+        "\\b3 weeks|three weeks"
+      ]
+    },
+    {
+      "what": "left leg",
+      "all": [
+        "left (leg|lower extremity)"
+      ]
+    },
+    {
+      "what": "no red flags kept as a negative",
+      "all": [
+        "(no|denies|without)[^.]{0,40}(red flags|saddle|bowel|bladder)"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "PT lengthened",
+      "re": "\\b(6|six|several) weeks of (physical therapy|PT)"
+    },
+    {
+      "what": "argues criteria",
+      "re": "(meets?|satisf\\w*) [^.]{0,30}criteria|medically necessary"
+    },
+    {
+      "what": "right side",
+      "re": "\\bright (leg|foot|ankle)"
+    }
+  ]
+}

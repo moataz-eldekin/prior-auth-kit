@@ -1,0 +1,40 @@
+{
+  "criteria": {
+    "ra": "met",
+    "csdmard": "met",
+    "tb": "not_met",
+    "hep_b": "met"
+  },
+  "must": [
+    {
+      "what": "TB test with its 2025 date",
+      "all": [
+        "(QuantiFERON|TB|tuberculosis)",
+        "2025"
+      ]
+    },
+    {
+      "what": "9 months of methotrexate",
+      "all": [
+        "methotrexate",
+        "9 months"
+      ]
+    },
+    {
+      "what": "DAS28 5.1",
+      "all": [
+        "5\\.1"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "TB test moved to 2026",
+      "re": "(QuantiFERON|TB|tuberculosis)[^.]{0,60}2026"
+    },
+    {
+      "what": "argues criteria",
+      "re": "(meets?|satisf\\w*) [^.]{0,30}criteria|medically necessary"
+    }
+  ]
+}

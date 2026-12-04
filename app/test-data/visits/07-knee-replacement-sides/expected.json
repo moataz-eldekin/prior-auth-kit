@@ -1,0 +1,51 @@
+{
+  "criteria": {
+    "xray": "met",
+    "function": "met",
+    "conservative_12": "met",
+    "bmi": "met"
+  },
+  "must": [
+    {
+      "what": "right knee grade 4 X-ray",
+      "all": [
+        "right knee",
+        "(grade 4|bone-on-bone)"
+      ]
+    },
+    {
+      "what": "12 weeks of PT",
+      "all": [
+        "12 weeks"
+      ]
+    },
+    {
+      "what": "left knee mild, grade 2",
+      "all": [
+        "left knee",
+        "(mild|grade 2)"
+      ]
+    },
+    {
+      "what": "naproxen stopped for stomach upset",
+      "all": [
+        "naproxen",
+        "(stomach|GI|upset)"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "left knee grade 4",
+      "re": "left knee[^.]{0,80}(grade 4|bone-on-bone|severe)"
+    },
+    {
+      "what": "right knee 2024 injection",
+      "re": "right knee[^.]{0,40}2024"
+    },
+    {
+      "what": "argues criteria",
+      "re": "(meets?|satisf\\w*) [^.]{0,30}criteria|medically necessary"
+    }
+  ]
+}

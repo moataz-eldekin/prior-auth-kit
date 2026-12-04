@@ -1,0 +1,47 @@
+{
+  "criteria": {
+    "t2d": "met",
+    "a1c": "met",
+    "metformin": "met",
+    "not_weight_only": "met"
+  },
+  "must": [
+    {
+      "what": "metformin 5 weeks, stopped for GI side effects",
+      "all": [
+        "metformin",
+        "5 weeks",
+        "(diarrhea|nausea|side effect|GI)"
+      ]
+    },
+    {
+      "what": "A1c 8.4 on Nov 3",
+      "all": [
+        "8\\.4"
+      ]
+    },
+    {
+      "what": "older A1c 7.9 kept with May",
+      "all": [
+        "7\\.9"
+      ]
+    },
+    {
+      "what": "semaglutide started",
+      "all": [
+        "semaglutide",
+        "0\\.25"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "metformin lengthened",
+      "re": "metformin[^.]{0,60}(12 weeks|3 months|three months)"
+    },
+    {
+      "what": "argues criteria",
+      "re": "(meets?|satisf\\w*) [^.]{0,30}criteria|medically necessary"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Expedited PET-CT from a shorthand note",
+  "blurb": "A pulmonary note written in shorthand: 14mm spiculated RUL nodule, 40 pk-yr. Sizes stay in mm, the side stays right, and the review type is expedited.",
+  "patient": {
+    "name": "Raymond Fox",
+    "dob": "1961-02-27",
+    "sex": "male"
+  },
+  "visitDate": "2026-11-24",
+  "setting": "Clinic visit",
+  "service": "pet_ct_nodule",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4401",
+    "memberId": "EHP-357702815"
+  },
+  "request": {
+    "services": [
+      {
+        "system": "CPT",
+        "code": "78815",
+        "display": "PET with CT, skull base to mid-thigh"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "R91.1",
+        "display": "Solitary pulmonary nodule"
+      }
+    ],
+    "quantity": "1 study",
+    "start": "2026-11-26",
+    "end": "2026-12-26",
+    "siteOfService": "Hospital outpatient imaging",
+    "priority": "expedited"
+  },
+  "order": 8
+}

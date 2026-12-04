@@ -1,0 +1,39 @@
+{
+  "title": "Adalimumab with a 14-month-old TB test",
+  "blurb": "Rheumatoid arthritis after 9 months of methotrexate. The TB test is negative but from September 2025, older than the 12 months the policy allows. Expect Not met.",
+  "patient": {
+    "name": "Helen Brandt",
+    "dob": "1975-01-22",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-20",
+  "setting": "Clinic visit",
+  "service": "adalimumab_ra",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4401",
+    "memberId": "EHP-660128874"
+  },
+  "request": {
+    "services": [
+      {
+        "system": "HCPCS",
+        "code": "J0135",
+        "display": "Injection, adalimumab, 20 mg"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "M05.79",
+        "display": "Rheumatoid arthritis with rheumatoid factor of multiple sites"
+      }
+    ],
+    "quantity": "52 units (40 mg every 2 weeks)",
+    "start": "2026-12-01",
+    "end": "2027-11-30",
+    "priority": "standard"
+  },
+  "order": 4
+}

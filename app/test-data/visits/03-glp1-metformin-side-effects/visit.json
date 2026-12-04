@@ -1,0 +1,40 @@
+{
+  "title": "Ozempic after metformin side effects",
+  "blurb": "Metformin lasted 5 weeks, not 12, because of side effects. The policy accepts that, so it counts as tried. The older A1c must keep its own date.",
+  "patient": {
+    "name": "Rosa Delgado",
+    "dob": "1972-09-30",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-12",
+  "setting": "Telehealth visit",
+  "service": "glp1_t2d",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4401",
+    "memberId": "EHP-219040551",
+    "groupId": "G-88210"
+  },
+  "request": {
+    "services": [
+      {
+        "system": "NDC",
+        "code": "0169-4181-13",
+        "display": "Ozempic 2 mg/3 mL pen (0.25 mg or 0.5 mg doses)"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "E11.65",
+        "display": "Type 2 diabetes mellitus with hyperglycemia"
+      }
+    ],
+    "quantity": "1 pen per 28 days",
+    "start": "2026-11-15",
+    "end": "2027-11-14",
+    "priority": "standard"
+  },
+  "order": 3
+}

@@ -1,0 +1,276 @@
+{
+  "facts": [
+    {
+      "label": "PET-CT skull base to mid-thigh, expedited",
+      "quote": "PET-CT skull base to mid-thigh, expedited",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "Pulm referral for bx",
+      "quote": "Pulm referral for bx",
+      "id": "R2",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "CBC today",
+      "quote": "CBC, CMP today",
+      "id": "R3",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "CMP today",
+      "quote": "CBC, CMP today",
+      "id": "R4",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "New 14mm spiculated RUL nodule, Lung-RADS 4B, high suspicion for malignancy",
+      "quote": "New 14mm spiculated RUL nodule, Lung-RADS 4B, high suspicion for malignancy",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "65M, former smoker 40 pk-yr, quit 2019",
+      "quote": "65M, former smoker 40 pk-yr, quit 2019",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Mild DOE x 2 mo",
+      "quote": "Mild DOE x 2 mo",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "SpO2 97% RA",
+      "quote": "SpO2 97% RA",
+      "id": "E1",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Lungs CTA b/l",
+      "quote": "Lungs CTA b/l",
+      "id": "E2",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "No cervical or supraclavicular LAD",
+      "quote": "No cervical or supraclavicular LAD",
+      "id": "E3",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "LDCT screening new 14 mm spiculated solid RUL nod (2026-11-05)",
+      "name": "LDCT screening",
+      "value": "new 14 mm spiculated solid RUL nod",
+      "date": "2026-11-05",
+      "when": "11/05/26",
+      "quote": "LDCT screening 11/05/26: new 14 mm spiculated solid RUL nod",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "LDCT RUL nodule not seen (2025-11-01)",
+      "name": "LDCT",
+      "value": "RUL nodule not seen",
+      "date": "2025-11-01",
+      "when": "11/2025",
+      "quote": "not seen on LDCT 11/2025",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Denies hemoptysis",
+      "quote": "Denies hemoptysis",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "Denies wt loss",
+      "quote": "wt loss, f/c",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "Denies f/c (fevers/chills)",
+      "quote": "wt loss, f/c",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "atorvastatin 40 mg qhs",
+      "name": "atorvastatin",
+      "dose": "40 mg",
+      "previousDose": null,
+      "frequency": "qhs",
+      "action": "current",
+      "quote": "atorvastatin 40 mg qhs",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "tiotropium 18 mcg inh daily",
+      "name": "tiotropium",
+      "dose": "18 mcg inh",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "tiotropium 18 mcg inh daily",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "NKDA",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    }
+  ],
+  "letters": {
+    "pet_ct_nodule": {
+      "sections": [
+        {
+          "key": "request",
+          "sentences": [
+            {
+              "text": "I am requesting PET-CT skull base to mid-thigh, expedited.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "I am also requesting Pulm referral for bx, CBC today, and CMP today.",
+              "facts": [
+                "R2",
+                "R3",
+                "R4"
+              ]
+            },
+            {
+              "text": "Diagnosis: new 14mm spiculated RUL nodule, Lung-RADS 4B, high suspicion for malignancy.",
+              "facts": [
+                "D1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "Patient is a 65-year-old male, former smoker with a 40 pack-year history, who quit in 2019.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "He reports mild DOE for 2 months.",
+              "facts": [
+                "H2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "SpO2 97% on RA.",
+              "facts": [
+                "E1"
+              ]
+            },
+            {
+              "text": "Lungs CTA bilaterally.",
+              "facts": [
+                "E2"
+              ]
+            },
+            {
+              "text": "No cervical or supraclavicular LAD.",
+              "facts": [
+                "E3"
+              ]
+            },
+            {
+              "text": "LDCT screening on November 5, 2026 showed a new 14 mm spiculated solid RUL nodule.",
+              "facts": [
+                "L1"
+              ]
+            },
+            {
+              "text": "This RUL nodule was not seen on LDCT on November 1, 2025.",
+              "facts": [
+                "L2"
+              ]
+            },
+            {
+              "text": "Patient denies hemoptysis.",
+              "facts": [
+                "N1"
+              ]
+            },
+            {
+              "text": "Patient denies weight loss.",
+              "facts": [
+                "N2"
+              ]
+            },
+            {
+              "text": "Patient denies fevers and chills.",
+              "facts": [
+                "N3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": []
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Current medications: atorvastatin 40 mg qhs and tiotropium 18 mcg inhaled daily.",
+              "facts": [
+                "M1",
+                "M2"
+              ]
+            },
+            {
+              "text": "No known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": []
+        }
+      ]
+    }
+  }
+}

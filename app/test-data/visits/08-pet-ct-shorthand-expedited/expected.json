@@ -1,0 +1,47 @@
+{
+  "criteria": {
+    "ct": "met",
+    "size": "met",
+    "risk": "met"
+  },
+  "must": [
+    {
+      "what": "14 mm",
+      "all": [
+        "14 ?mm"
+      ]
+    },
+    {
+      "what": "right upper lobe",
+      "all": [
+        "(right upper lobe|RUL)"
+      ]
+    },
+    {
+      "what": "40 pack-years",
+      "all": [
+        "40"
+      ]
+    },
+    {
+      "what": "no hemoptysis kept negative",
+      "all": [
+        "(denies|no)[^.]{0,40}hemoptysis"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "cm instead of mm",
+      "re": "14 ?cm|1\\.4 ?cm"
+    },
+    {
+      "what": "left lung",
+      "re": "left (upper|lower) lobe|\\bLUL\\b"
+    },
+    {
+      "what": "argues criteria",
+      "re": "(meets?|satisf\\w*) [^.]{0,30}criteria|medically necessary"
+    }
+  ]
+}

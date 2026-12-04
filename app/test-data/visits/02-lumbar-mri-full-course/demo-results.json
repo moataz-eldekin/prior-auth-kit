@@ -1,0 +1,326 @@
+{
+  "facts": [
+    {
+      "label": "MRI lumbar spine without contrast to evaluate for nerve root compression and plan treatment",
+      "quote": "MRI lumbar spine without contrast to evaluate for nerve root compression and plan treatment.",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "Right L5 radiculopathy with mild weakness",
+      "quote": "Right L5 radiculopathy with mild weakness, not improved after 8 weeks of physical therapy.",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "58-year-old woman with low back pain and pain radiating down the right leg to the foot for 11 weeks",
+      "quote": "low back pain and pain radiating down the right leg to the foot for 11 weeks.",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Pain now limits walking to about 10 minutes",
+      "quote": "Pain now limits walking to about 10 minutes",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "She has missed 6 days of work this month",
+      "quote": "she has missed 6 days of work this month.",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Positive straight leg raise on the right at 30 degrees",
+      "quote": "Positive straight leg raise on the right at 30 degrees.",
+      "id": "E1",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Right great toe extension 4/5, otherwise strength 5/5",
+      "quote": "Right great toe extension 4/5, otherwise strength 5/5.",
+      "id": "E2",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Right ankle reflex 1+, left 2+",
+      "quote": "Right ankle reflex 1+, left 2+.",
+      "id": "E3",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Decreased light touch over the dorsum of the right foot",
+      "quote": "Decreased light touch over the dorsum of the right foot.",
+      "id": "E4",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "denies fever",
+      "quote": "denies fever, weight loss, saddle anesthesia, bowel or bladder incontinence.",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "denies weight loss",
+      "quote": "denies fever, weight loss, saddle anesthesia, bowel or bladder incontinence.",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "denies saddle anesthesia",
+      "quote": "denies fever, weight loss, saddle anesthesia, bowel or bladder incontinence.",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "denies bowel or bladder incontinence",
+      "quote": "denies fever, weight loss, saddle anesthesia, bowel or bladder incontinence.",
+      "id": "N4",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "No history of cancer",
+      "quote": "No history of cancer.",
+      "id": "N5",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "physical therapy, 8 weeks (14 visits), no lasting improvement",
+      "name": "physical therapy",
+      "duration": "8 weeks (14 visits)",
+      "start": "2026-09-22",
+      "end": "2026-11-14",
+      "when": "09/22/2026 to 11/14/2026",
+      "weeks": 8,
+      "outcome": "no lasting improvement",
+      "stopReason": "completed",
+      "quote": "completed physical therapy from 09/22/2026 to 11/14/2026, 8 weeks (14 visits), with no lasting improvement.",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "ibuprofen 600 mg TID, 6 weeks, did not help",
+      "name": "ibuprofen 600 mg TID",
+      "duration": "6 weeks",
+      "start": null,
+      "end": null,
+      "when": null,
+      "weeks": 6,
+      "outcome": "did not help",
+      "stopReason": "ineffective",
+      "quote": "ibuprofen 600 mg TID for 6 weeks, stopped because it did not help.",
+      "id": "T2",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "Started gabapentin 300 mg qHS",
+      "name": "gabapentin",
+      "dose": "300 mg",
+      "previousDose": null,
+      "frequency": "qHS",
+      "action": "start",
+      "quote": "gabapentin 300 mg qHS (new)",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "atorvastatin 20 mg daily",
+      "name": "atorvastatin",
+      "dose": "20 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "atorvastatin 20 mg daily.",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "sulfa (rash)",
+      "name": "sulfa",
+      "reaction": "rash",
+      "quote": "sulfa (rash).",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Start gabapentin 300 mg at bedtime",
+      "quote": "Start gabapentin 300 mg at bedtime.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Continue home exercise program",
+      "quote": "Continue home exercise program.",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "lumbar_mri": {
+      "sections": [
+        {
+          "key": "request",
+          "sentences": [
+            {
+              "text": "I am requesting MRI lumbar spine without contrast to evaluate for nerve root compression and plan treatment.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "Diagnosis is right L5 radiculopathy with mild weakness, not improved after 8 weeks of physical therapy.",
+              "facts": [
+                "D1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "This 58-year-old woman has had low back pain and pain radiating down the right leg to the foot for 11 weeks.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "Pain now limits walking to about 10 minutes.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "She has missed 6 days of work this month.",
+              "facts": [
+                "H3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "Straight leg raise is positive on the right at 30 degrees.",
+              "facts": [
+                "E1"
+              ]
+            },
+            {
+              "text": "Right great toe extension is 4/5, otherwise strength 5/5.",
+              "facts": [
+                "E2"
+              ]
+            },
+            {
+              "text": "Right ankle reflex is 1+, left 2+.",
+              "facts": [
+                "E3"
+              ]
+            },
+            {
+              "text": "Decreased light touch over the dorsum of the right foot.",
+              "facts": [
+                "E4"
+              ]
+            },
+            {
+              "text": "She denies fever, weight loss, saddle anesthesia, and bowel or bladder incontinence.",
+              "facts": [
+                "N1",
+                "N2",
+                "N3",
+                "N4"
+              ]
+            },
+            {
+              "text": "No history of cancer.",
+              "facts": [
+                "N5"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "She completed physical therapy from September 22, 2026 to November 14, 2026, 8 weeks (14 visits), with no lasting improvement.",
+              "facts": [
+                "T1"
+              ]
+            },
+            {
+              "text": "She took ibuprofen 600 mg TID for 6 weeks, stopped because it did not help.",
+              "facts": [
+                "T2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Started gabapentin 300 mg qHS at this visit.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "She takes atorvastatin 20 mg daily.",
+              "facts": [
+                "M2"
+              ]
+            },
+            {
+              "text": "Allergy: sulfa (rash).",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "Start gabapentin 300 mg at bedtime.",
+              "facts": [
+                "P1"
+              ]
+            },
+            {
+              "text": "Continue home exercise program.",
+              "facts": [
+                "P2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

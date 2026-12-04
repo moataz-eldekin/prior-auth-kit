@@ -1,0 +1,41 @@
+{
+  "title": "Right knee replacement, left knee history",
+  "blurb": "Severe arthritis of the right knee, with an old injection in the left knee. Every side has to stay on its own knee, and naproxen stopped for side effects.",
+  "patient": {
+    "name": "Evelyn Carter",
+    "dob": "1954-04-18",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-16",
+  "setting": "Clinic visit",
+  "service": "knee_arthroplasty",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4401",
+    "memberId": "EHP-904412378",
+    "groupId": "G-31005"
+  },
+  "request": {
+    "services": [
+      {
+        "system": "CPT",
+        "code": "27447",
+        "display": "Total knee arthroplasty"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "M17.11",
+        "display": "Unilateral primary osteoarthritis, right knee"
+      }
+    ],
+    "quantity": "1 procedure",
+    "start": "2027-01-11",
+    "end": "2027-03-31",
+    "siteOfService": "Inpatient hospital",
+    "priority": "standard"
+  },
+  "order": 7
+}

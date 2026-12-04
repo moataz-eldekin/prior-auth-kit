@@ -1,0 +1,335 @@
+{
+  "facts": [
+    {
+      "label": "adalimumab biosimilar 40 mg subcutaneously every 2 weeks",
+      "quote": "Add adalimumab biosimilar 40 mg subcutaneously every 2 weeks",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "Rheumatoid arthritis, high disease activity despite 9 months of methotrexate",
+      "quote": "Rheumatoid arthritis, high disease activity despite 9 months of methotrexate",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "Seropositive rheumatoid arthritis diagnosed in March 2024, rheumatoid factor and anti-CCP positive",
+      "quote": "Seropositive rheumatoid arthritis diagnosed in March 2024, rheumatoid factor and anti-CCP positive",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Morning stiffness 90 minutes",
+      "quote": "Morning stiffness 90 minutes",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Swelling of both wrists and several MCP joints",
+      "quote": "Swelling of both wrists and several MCP joints",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "7 swollen and 9 tender joints, including both wrists and the right 2nd and 3rd MCPs",
+      "quote": "7 swollen and 9 tender joints, including both wrists and the right 2nd and 3rd MCPs",
+      "id": "E1",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "DAS28-CRP 5.1 (2026-11-20)",
+      "name": "DAS28-CRP",
+      "value": "5.1",
+      "date": "2026-11-20",
+      "when": "today",
+      "quote": "DAS28-CRP 5.1 today",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "CRP 18 mg/L (2026-11-14)",
+      "name": "CRP",
+      "value": "18 mg/L",
+      "date": "2026-11-14",
+      "when": "11/14/2026",
+      "quote": "CRP 18 mg/L on 11/14/2026",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "QuantiFERON-TB Gold negative (2025-09-15)",
+      "name": "QuantiFERON-TB Gold",
+      "value": "negative",
+      "date": "2025-09-15",
+      "when": "09/15/2025",
+      "quote": "QuantiFERON-TB Gold negative on 09/15/2025",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Hepatitis B surface antigen negative (2025-09-15)",
+      "name": "Hepatitis B surface antigen",
+      "value": "negative",
+      "date": "2025-09-15",
+      "when": "09/15/2025",
+      "quote": "Hepatitis B surface antigen negative on 09/15/2025",
+      "id": "L4",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Hepatitis C antibody negative (2025-09-15)",
+      "name": "Hepatitis C antibody",
+      "value": "negative",
+      "date": "2025-09-15",
+      "when": "09/15/2025",
+      "quote": "Hepatitis C antibody negative on 09/15/2025",
+      "id": "L5",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "hydroxychloroquine 200 mg BID, April 2024 to January 2025, not effective",
+      "name": "hydroxychloroquine 200 mg BID",
+      "duration": "April 2024 to January 2025",
+      "start": null,
+      "end": null,
+      "when": "April 2024 to January 2025",
+      "weeks": null,
+      "outcome": "not effective",
+      "stopReason": "ineffective",
+      "quote": "Hydroxychloroquine 200 mg BID from April 2024 to January 2025, stopped because it was not effective",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "methotrexate 20 mg weekly, 9 months, partial response only",
+      "name": "methotrexate 20 mg weekly",
+      "duration": "9 months",
+      "start": null,
+      "end": null,
+      "when": "since February 2026",
+      "weeks": 39,
+      "outcome": "partial response only",
+      "stopReason": "ongoing",
+      "quote": "Methotrexate since February 2026, now 20 mg weekly with folic acid 1 mg daily, 9 months, with partial response only",
+      "id": "T2",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "Started adalimumab biosimilar 40 mg every 2 weeks",
+      "name": "adalimumab biosimilar",
+      "dose": "40 mg",
+      "previousDose": null,
+      "frequency": "every 2 weeks",
+      "action": "start",
+      "quote": "Add adalimumab biosimilar 40 mg subcutaneously every 2 weeks",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "methotrexate 20 mg weekly",
+      "name": "methotrexate",
+      "dose": "20 mg",
+      "previousDose": null,
+      "frequency": "weekly",
+      "action": "current",
+      "quote": "methotrexate 20 mg weekly",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "folic acid 1 mg daily",
+      "name": "folic acid",
+      "dose": "1 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "folic acid 1 mg daily",
+      "id": "M3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "penicillin (hives)",
+      "name": "penicillin",
+      "reaction": "hives",
+      "quote": "penicillin (hives)",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Continue methotrexate 20 mg weekly and folic acid 1 mg daily",
+      "quote": "Continue methotrexate 20 mg weekly and folic acid 1 mg daily",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Recheck in 3 months",
+      "quote": "Recheck in 3 months",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "adalimumab_ra": {
+      "sections": [
+        {
+          "key": "request",
+          "sentences": [
+            {
+              "text": "I am requesting adalimumab biosimilar 40 mg subcutaneously every 2 weeks for rheumatoid arthritis with high disease activity despite 9 months of methotrexate.",
+              "facts": [
+                "R1",
+                "D1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "Seropositive rheumatoid arthritis was diagnosed in March 2024, with rheumatoid factor and anti-CCP positive.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "Morning stiffness lasts 90 minutes.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "There is swelling of both wrists and several MCP joints.",
+              "facts": [
+                "H3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "Exam shows 7 swollen and 9 tender joints, including both wrists and the right 2nd and 3rd MCPs.",
+              "facts": [
+                "E1"
+              ]
+            },
+            {
+              "text": "DAS28-CRP was 5.1 on November 20, 2026.",
+              "facts": [
+                "L1"
+              ]
+            },
+            {
+              "text": "CRP was 18 mg/L on November 14, 2026.",
+              "facts": [
+                "L2"
+              ]
+            },
+            {
+              "text": "QuantiFERON-TB Gold was negative on September 15, 2025.",
+              "facts": [
+                "L3"
+              ]
+            },
+            {
+              "text": "Hepatitis B surface antigen was negative on September 15, 2025.",
+              "facts": [
+                "L4"
+              ]
+            },
+            {
+              "text": "Hepatitis C antibody was negative on September 15, 2025.",
+              "facts": [
+                "L5"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "Hydroxychloroquine 200 mg BID was used from April 2024 to January 2025 and was stopped because it was not effective.",
+              "facts": [
+                "T1"
+              ]
+            },
+            {
+              "text": "Methotrexate has been used since February 2026 for 9 months at 20 mg weekly with partial response only.",
+              "facts": [
+                "T2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Adalimumab biosimilar 40 mg every 2 weeks was started at this visit.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "Methotrexate 20 mg weekly is continued.",
+              "facts": [
+                "M2"
+              ]
+            },
+            {
+              "text": "Folic acid 1 mg daily is continued.",
+              "facts": [
+                "M3"
+              ]
+            },
+            {
+              "text": "The patient has a penicillin allergy with hives.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "Continue methotrexate 20 mg weekly and folic acid 1 mg daily.",
+              "facts": [
+                "P1"
+              ]
+            },
+            {
+              "text": "Recheck in 3 months.",
+              "facts": [
+                "P2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
