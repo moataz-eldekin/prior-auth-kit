@@ -2,6 +2,8 @@
 
 An open-source app that builds a prior authorization packet from a visit note, built on the [Sully API](https://sully.ai/api). [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) pulls out the facts a health plan asks for, each with the exact words it came from. Plain code checks every payer criterion against those facts: met, not met or not documented. [Sully M1](https://docs.sully.ai/sully-m1.md) writes the letter of medical necessity from the facts only, and never sees the criteria. Plain code checks every sentence, the clinician signs, and the packet prints for fax or goes out as a FHIR request bundle in the shape of the Da Vinci Prior Authorization Support (PAS) request.
 
+**Try it:** [live demo](https://sullybuild.vercel.app/prior-auth) (capped at 60 live calls a day), [video walkthrough](https://youtu.be/40E_AJrvPoQ), [build kit page](https://www.sully.ai/build/prior-auth).
+
 <p>
   <img src="docs/screenshots/review.png" alt="The review screen: the payer criteria with met, not met and not documented, the letter with a fact chip under each sentence, and the visit note" width="820">
 </p>
